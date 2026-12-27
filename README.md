@@ -45,6 +45,20 @@ The simulations showed the expected FIFO behavior and status flags for these tes
 ## Simulation Waveforms
 
 The waveform screenshots for the different test cases are included in this repository.
+## Simulation Waveforms
+
+### Basic FIFO Operation
+![Basic Waveform](basic_waveform.png)
+
+### FIFO Full Condition
+![Full Waveform](full_waveform.png)
+
+### FIFO Empty Condition
+![Empty Waveform](empty_waveform.png)
+
+### Overflow and Underflow Protection
+![Protection Waveform](protection_waveform.png)
+
 
 ## Tools Used
 
