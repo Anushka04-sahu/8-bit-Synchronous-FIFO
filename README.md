@@ -87,3 +87,9 @@ While working on this project, I got a better understanding of FIFO operation, r
 Anushka sahu&#x20;
 
 ##
+## EDA Playground Simulation
+
+I designed and simulated this FIFO using EDA Playground with Icarus Verilog.
+
+**Simulation:**[https://edaplayground.com/x/LP3V](https://edaplayground.com/x/LP3V)
+
