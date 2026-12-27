@@ -7,6 +7,20 @@ This project is about designing and simulating an **8-bit Synchronous FIFO (Firs
 A FIFO is a type of memory in which the first data written is also the first data read. In this project, the FIFO can store up to 16 data values, with each value being 8 bits wide.
 
 The main aim of this project was to understand how a FIFO works and how to design and verify it using Verilog.
+## FIFO Architecture
+
+The FIFO consists of a memory block with 16 locations, where each location stores 8 bits of data.
+
+The main components used in my design are:
+
+- **FIFO Memory:** Stores the input data temporarily.
+- **Write Pointer:** Keeps track of the memory location where the next data will be written.
+- **Read Pointer:** Keeps track of the memory location from where the next data will be read.
+- **Counter:** Keeps track of the number of data values currently stored in the FIFO.
+- **Full Flag:** Indicates when all 16 memory locations are occupied.
+- **Empty Flag:** Indicates when the FIFO has no data available to read.
+
+Both read and write operations are synchronized with the same clock signal. The reset signal initializes the pointers, counter, and output data.
 
 ## Design Features
 
@@ -43,10 +57,7 @@ I tested the design under different conditions:
 The simulations showed the expected FIFO behavior and status flags for these test cases.
 
 ## Simulation Waveforms
-
 The waveform screenshots for the different test cases are included in this repository.
-## Simulation Waveforms
-
 ### Basic FIFO Operation
 ![Basic Waveform](basic_waveform.png)
 
